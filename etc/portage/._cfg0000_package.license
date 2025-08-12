@@ -1,0 +1,6 @@
+sys-kernel/linux-firmware @BINARY-REDISTRIBUTABLE
+sys-firmware/intel-microcode @BINARY-REDISTRIBUTABLE
+x11-drivers/nvidia-drivers NVIDIA-r2 @BINARY-REDISTRIBUTABLE
+net-im/discord all-rights-reserved 
+# required by app-editors/sublime-text (argument)
+>=app-editors/sublime-text-4_p4200 Sublime

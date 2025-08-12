@@ -1,0 +1,4 @@
+config_eno2="dhcp"
+
+modules_wlo1="wpa_supplicant"
+config_wlo1="dhcp"

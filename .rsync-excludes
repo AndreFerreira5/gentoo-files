@@ -1,0 +1,14 @@
+# Portage sensitive stuff
+etc/portage/binrepos.conf
+etc/portage/gnupg/**
+
+# Secrets
+etc/ssh/ssh_host_*_key*
+etc/ssl/private/**
+etc/letsencrypt/**
+etc/NetworkManager/system-connections/**
+
+# Temp/noise
+**/*~
+**/*.bak
+**/.#*

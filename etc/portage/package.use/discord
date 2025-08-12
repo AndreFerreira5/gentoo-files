@@ -1,0 +1,2 @@
+net-im/discord wayland appindicator
+>=dev-libs/libdbusmenu-16.04.0-r3 gtk3

@@ -1,0 +1,5 @@
+www-client/firefox wayland pulseaudio dbus ffmpeg openh264 hwaccel system-png l10n_en-GB
+>=media-libs/libvpx-1.14.1 postproc
+>=media-libs/libpng-1.6.47 apng
+>=x11-base/xorg-server-21.1.18 xvfb
+>=media-plugins/alsa-plugins-1.2.12 pulseaudio

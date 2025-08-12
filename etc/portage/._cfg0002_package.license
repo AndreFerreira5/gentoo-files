@@ -1,0 +1,9 @@
+sys-kernel/linux-firmware @BINARY-REDISTRIBUTABLE
+sys-firmware/intel-microcode @BINARY-REDISTRIBUTABLE
+x11-drivers/nvidia-drivers NVIDIA-r2 @BINARY-REDISTRIBUTABLE
+net-im/discord all-rights-reserved 
+>=app-editors/sublime-text-4_p4200 Sublime
+>=dev-util/nvidia-cuda-toolkit-12.9.1 NVIDIA-CUDA
+=dev-util/clion-2024.3.5 IDEA IDEA_Academic IDEA_Classroom IDEA_OpenSource IDEA_Personal
+# required by dev-util/rust-rover (argument)
+>=dev-util/rust-rover-2024.2.1-r1 idea-eap-EULA

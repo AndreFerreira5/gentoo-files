@@ -1,0 +1,2 @@
+# required by net-wireless/iwgtk (argument)
+=net-wireless/iwgtk-0.9 ~amd64
